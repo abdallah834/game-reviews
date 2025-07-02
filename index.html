@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <link rel="icon" href="images/logo-sm.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Nerko+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/bootstrap-reboot.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <!-- font awesome -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="css/queries.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <script src="js/bootstrap.bundle.min.js" defer></script>
+    <script src="js/all.min.js" defer></script>
+
+    <script type="module" src="js/index.js"></script>
+  </head>
+  <body class="">
+    <section class="game-details d-none">
+      <div class="container">
+        <div
+          class="heading d-flex justify-content-between align-items-center py-4"
+        >
+          <h3 class="game-details-txt m-0">Game Details</h3>
+          <button class="game-details-colse-btn">
+            <i class="fa-solid fa-x"></i>
+          </button>
+        </div>
+        <div
+          class="details-row-container d-flex justify-content-center align-items-center height-fit"
+        >
+          <div class="row details-row flex-column flex-lg-row pb-4">
+            <div class="col height-fit">
+              <img src="" alt="" class="details-img w-100" />
+            </div>
+            <div class="col height-fit mt-3 mt-lg-0">
+              <h3 class="game-details-title">Title:</h3>
+              <div class="d-flex flex-column my-3 gap-2">
+                <span class="details-info"
+                  >Category:
+                  <span class="details-category info-txt py-1 px-2"
+                    >MMO</span
+                  ></span
+                >
+                <span class="details-info"
+                  >Platform:
+                  <span class="details-platform info-txt py-1 px-2"
+                    >windows</span
+                  ></span
+                >
+                <span class="details-info"
+                  >Status:
+                  <span class="details-status info-txt py-1 px-2"></span
+                ></span>
+              </div>
+              <div class="details-text-container">
+                <p class="details-game-description"></p>
+              </div>
+
+              <a
+                class="detials-visit-btn btn btn-outline-warning text-white mt-2"
+                target="blank"
+                href=""
+              >
+                Show Game
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div
+      class="spinner-container d-flex flex-row justify-content-center align-items-center w-100"
+    >
+      <div class="spinner-border text-info" role="status">
+        <span class="visually-hidden"></span>
+      </div>
+    </div>
+    <section class="categories-nav"></section>
+    <main class="main-section container">
+      <!-- Categories Section start-->
+      <nav class="container nav-container navbar navbar-expand-lg">
+        <div class="container-fluid">
+          <div class="logo-container d-flex flex-row align-items-center gap-2">
+            <img src="images/logo-sm.png" alt="page logo" class="page-logo" />
+            <span class="navbar-brand" href="#">Game reviews</span>
+          </div>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-end"
+            id="navbarNav"
+          >
+            <ul
+              class="nav flex-column justify-content-lg-end d-lg-flex flex-lg-row"
+            >
+              <li class="nav-item">
+                <a class="mmorpg-tab nav-link active" aria-current="page"
+                  >MMOrpg</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="shooter-tab nav-link">Shooter</a>
+              </li>
+              <li class="nav-item">
+                <a class="sailing-tab nav-link">Sailing</a>
+              </li>
+              <li class="nav-item">
+                <a class="permadeath-tab nav-link">Permadeath</a>
+              </li>
+              <li class="nav-item">
+                <a class="superhero-tab nav-link">Superhero</a>
+              </li>
+              <li class="nav-item">
+                <a class="pixel-tab nav-link">Pixel</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <!----------- Categories Section End----------->
+      <div
+        class="games-row row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4 gy-4 gy-lg-3 mt-4"
+      ></div>
+    </main>
+  </body>
+</html>
